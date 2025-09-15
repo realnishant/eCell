@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mini E‑Commerce Store</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+       
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="brand">
+            <div class="logo">SS</div>
+            <div>
+                <div class="title">Mini Store</div>
+                <div class="small">Built for practice — no payments</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <input class="search" placeholder="Search products..." id="search" />
+            <select id="category">
+                <option value="all">All categories</option>
+            </select>
+            <button class="btn ghost" id="clearStorage">Reset Cart</button>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+                <h2 style="margin:0">Products</h2>
+                <div class="small">Showing <span id="count">0</span> items</div>
+            </div>
+
+            <div class="products" id="products"></div>
+        </section>
+
+        <aside class="cart" id="cartPanel">
+            <h3>Your Cart</h3>
+            <div class="cart-list" id="cartList"></div>
+            <div class="total">
+                <div>Total</div>
+                <div id="totalPrice">₹0</div>
+            </div>
+            <div style="display:flex;gap:8px;margin-top:12px">
+                <button class="btn" id="checkout">Checkout</button>
+                <button class="btn ghost" id="clearCart">Clear</button>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        This is a demo store. Cart data is persisted in your browser's localStorage.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
